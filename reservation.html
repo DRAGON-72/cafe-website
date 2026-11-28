@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean & Byte Cafe - Reservation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- navbar -->
+    <header>
+        <div class="logo">Bean & Byte Cafe</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reservation.html" class="active">Reservation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="section-title">Reserve a Table</h1>
+        <p class="section-subtitle">Book a table for studying or hanging out with friends.</p>
+
+        <div class="form-box">
+            <form id="reservation-form">
+                <div class="form-group">
+                    <label for="res-name">Full Name *</label>
+                    <input type="text" id="res-name" placeholder="e.g. Aarav Sharma" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-email">Email *</label>
+                    <input type="email" id="res-email" placeholder="e.g. aarav@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-phone">Phone Number *</label>
+                    <input type="tel" id="res-phone" placeholder="e.g. 9876543210" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-date">Date *</label>
+                    <input type="date" id="res-date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-time">Time Slot *</label>
+                    <select id="res-time" required>
+                        <option value="">-- Select time --</option>
+                        <option value="9:00 AM">9:00 AM</option>
+                        <option value="11:30 AM">11:30 AM</option>
+                        <option value="2:00 PM">2:00 PM</option>
+                        <option value="5:00 PM">5:00 PM</option>
+                        <option value="7:30 PM">7:30 PM</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-guests">Number of Guests *</label>
+                    <input type="number" id="res-guests" min="1" max="10" value="2" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="res-notes">Special Requests</label>
+                    <textarea id="res-notes" rows="3" placeholder="Window seat, power plug, etc."></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%;">Book Table</button>
+            </form>
+
+            <div id="form-message" class="form-message"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bean & Byte Cafe | Made with HTML, CSS & JS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

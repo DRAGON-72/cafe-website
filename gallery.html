@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean & Byte Cafe - Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- navbar -->
+    <header>
+        <div class="logo">Bean & Byte Cafe</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="section-title">Photo Gallery</h1>
+        <p class="section-subtitle">Click any photo to zoom in.</p>
+
+        <div class="card-grid">
+            <div class="gallery-card">
+                <img src="images/hero.jpg" alt="Cafe seating area">
+                <div class="gallery-caption">Morning Sunlight & Seating</div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="images/barista.jpg" alt="Barista pouring latte art">
+                <div class="gallery-caption">Fresh Latte Art</div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="images/reading-corner.jpg" alt="Reading corner">
+                <div class="gallery-caption">Quiet Reading Corner</div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="images/cappuccino.jpg" alt="Hot cappuccino">
+                <div class="gallery-caption">Signature Cappuccino</div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="images/croissant-muffin.jpg" alt="Bakery pastries">
+                <div class="gallery-caption">Morning Bakery Specials</div>
+            </div>
+
+            <div class="gallery-card">
+                <img src="images/cheesecake.jpg" alt="Blueberry cheesecake">
+                <div class="gallery-caption">Blueberry Cheesecake</div>
+            </div>
+        </div>
+    </main>
+
+    <!-- lightbox popup -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <button id="close-lightbox" class="close-btn">&times;</button>
+            <img id="lightbox-img" src="" alt="Preview">
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Bean & Byte Cafe | Made with HTML, CSS & JS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

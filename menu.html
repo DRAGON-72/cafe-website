@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean & Byte Cafe - Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- navbar -->
+    <header>
+        <div class="logo">Bean & Byte Cafe</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="section-title">Our Menu</h1>
+        <p class="section-subtitle">Click a button to filter items.</p>
+
+        <!-- filter buttons -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="coffee">Coffee</button>
+            <button class="filter-btn" data-category="bakery">Bakery & Snacks</button>
+        </div>
+
+        <!-- menu cards -->
+        <div class="card-grid">
+            <div class="menu-card" data-category="coffee">
+                <img src="images/cappuccino.jpg" alt="Cappuccino">
+                <div class="card-body">
+                    <div class="card-header">
+                        <h3>Classic Cappuccino</h3>
+                        <span class="price">₹180</span>
+                    </div>
+                    <p>Rich espresso topped with steamed milk foam.</p>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="coffee">
+                <img src="images/iced-latte.jpg" alt="Iced Caramel Latte">
+                <div class="card-body">
+                    <div class="card-header">
+                        <h3>Iced Caramel Latte</h3>
+                        <span class="price">₹220</span>
+                    </div>
+                    <p>Chilled espresso with milk, ice, and caramel drizzle.</p>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="coffee">
+                <img src="images/barista.jpg" alt="Flat White">
+                <div class="card-body">
+                    <div class="card-header">
+                        <h3>House Flat White</h3>
+                        <span class="price">₹190</span>
+                    </div>
+                    <p>Double espresso shot with smooth steamed milk.</p>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="bakery">
+                <img src="images/croissant-muffin.jpg" alt="Croissant and Muffin">
+                <div class="card-body">
+                    <div class="card-header">
+                        <h3>Croissant & Muffin</h3>
+                        <span class="price">₹240</span>
+                    </div>
+                    <p>Warm butter croissant and chocolate chip muffin.</p>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="bakery">
+                <img src="images/cheesecake.jpg" alt="Blueberry Cheesecake">
+                <div class="card-body">
+                    <div class="card-header">
+                        <h3>Blueberry Cheesecake</h3>
+                        <span class="price">₹260</span>
+                    </div>
+                    <p>Creamy cheesecake topped with fresh blueberries.</p>
+                </div>
+            </div>
+
+            <div class="menu-card" data-category="bakery">
+                <img src="images/grilled-cheese.jpg" alt="Grilled Cheese Sandwich">
+                <div class="card-body">
+                    <div class="card-header">
+                        <h3>Grilled Cheese Sandwich</h3>
+                        <span class="price">₹210</span>
+                    </div>
+                    <p>Toasted sourdough with melted cheddar cheese.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Bean & Byte Cafe | Made with HTML, CSS & JS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
